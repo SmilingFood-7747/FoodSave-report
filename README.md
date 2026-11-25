@@ -2239,6 +2239,85 @@ El frontend publica la compilación de Angular y sus rutas en Firebase Hosting. 
 
 En esta sección se presentan las evidencias de colaboración del equipo durante el Sprint 2, considerando las contribuciones realizadas por cada integrante en los repositorios del proyecto.
 
+### 5.3.1. Diseño de Entrevistas
+
+Con el propósito de validar la propuesta de valor, la experiencia de usuario y las funcionalidades desarrolladas para FoodSave, el equipo de Smiling Food realizará entrevistas de validación con representantes de los dos segmentos objetivo definidos en el proyecto: **Negocios (restaurantes)** y **Clientes (consumidores)**. A diferencia de las entrevistas exploratorias realizadas durante la etapa de levantamiento de requerimientos, estas sesiones permitirán observar la interacción de los participantes con la Landing Page y la aplicación web, identificar dificultades de navegación y recopilar opiniones sobre la utilidad de la solución.
+
+La validación se realizará mediante sesiones semiestructuradas en las que el entrevistador presentará la Landing Page, propondrá tareas concretas dentro de la aplicación y formulará ocho preguntas abiertas para cada segmento. Se priorizará la observación del comportamiento del participante antes de explicar cómo completar las tareas, a fin de identificar problemas reales de comprensión y usabilidad. Las funcionalidades que no estén disponibles de extremo a extremo podrán evaluarse mediante prototipos o escenarios simulados, dejando constancia de esta condición.
+
+#### Segmento objetivo 1: Negocios (restaurantes)
+
+**Perfil del participante:** Propietarios, administradores o responsables de restaurantes con atención presencial, principalmente de clase media y alta en zonas urbanas de Lima Metropolitana, interesados en reducir el desperdicio de alimentos preparados y recuperar parte del valor de los productos no vendidos.
+
+**Objetivo de validación:** Determinar si los responsables de restaurantes comprenden la propuesta de FoodSave y pueden utilizar el flujo de publicación y gestión de ofertas y reservas, además de identificar su disposición a incorporar la plataforma en sus operaciones durante las últimas horas de atención.
+
+**Elementos que se presentarán durante la sesión:**
+
+- **Landing Page:** Secciones Home, How it works, Benefits, Impact y Contact, para evaluar la claridad de la propuesta de valor, los beneficios para los restaurantes y la facilidad para identificar la acción principal.
+- **Aplicación web:** Interfaces de acceso, creación de ofertas (*Create New Offer*) y consulta de reservaciones del negocio.
+- **Escenario de prueba:** Un restaurante dispone de varios platos preparados aptos para el consumo que no se vendieron durante la jornada y desea ofrecerlos con descuento antes del cierre.
+
+**User Flows por validar:**
+
+| Código | User Flow | Recorrido de validación | Resultado esperado |
+|---|---|---|---|
+| N-F01 | Comprender la propuesta de valor | Ingresar a la Landing Page → revisar How it works y Benefits → identificar cómo FoodSave ayuda al restaurante. | El participante explica el beneficio de publicar excedentes sin ayuda del entrevistador. |
+| N-F02 | Acceder a la aplicación | Abrir la aplicación → localizar el inicio de sesión → acceder con una cuenta de prueba del negocio. | El participante identifica el mecanismo de acceso y llega a la interfaz correspondiente. |
+| N-F03 | Publicar una oferta | Ingresar a Create New Offer → completar datos del plato, precio con descuento y disponibilidad → publicar o simular la publicación. | El participante comprende los campos y logra completar la publicación. |
+| N-F04 | Consultar reservas | Acceder a las reservaciones del negocio → revisar las reservas pendientes y completadas → identificar la oferta correspondiente. | El participante reconoce el estado y la información de cada reserva. |
+| N-F05 | Validar el recojo | Seleccionar una reserva → ingresar o verificar el código de recojo → confirmar la entrega, cuando el flujo esté disponible. | El participante comprende cómo verificar que el pedido fue recogido. |
+
+**Preguntas de validación (8):**
+
+1. Después de revisar la Landing Page, ¿cómo describiría el servicio de FoodSave y qué beneficio considera que podría aportar a su restaurante?
+2. ¿Qué información de la Landing Page le resultó más útil y qué aspecto le generó dudas o necesitaría una explicación adicional?
+3. Al intentar publicar un plato con descuento, ¿qué tan claro le resultó el proceso y en qué paso encontró dificultades?
+4. ¿La información solicitada para crear una oferta —como descripción, precio y disponibilidad— le parece suficiente para representar los excedentes de su restaurante? ¿Qué modificaría?
+5. ¿Qué opina de la forma en que se muestran las reservas pendientes y completadas? ¿Qué información necesitaría para gestionarlas durante su jornada laboral?
+6. ¿Cómo evalúa el proceso de verificación del código de recojo y qué inconvenientes cree que podrían presentarse al atender a un cliente?
+7. Considerando el funcionamiento mostrado, ¿en qué situaciones reales de su restaurante utilizaría FoodSave y qué factores podrían impedirle hacerlo?
+8. Después de probar la plataforma, ¿qué funcionalidad o mejora considera prioritaria para que su restaurante decida utilizarla de manera habitual?
+
+#### Segmento objetivo 2: Clientes (consumidores)
+
+**Perfil del participante:** Jóvenes y adultos de Lima Metropolitana que consumen alimentos en restaurantes con frecuencia y buscan platos de calidad a precios más accesibles, especialmente en establecimientos cercanos a su ubicación.
+
+**Objetivo de validación:** Evaluar si los consumidores comprenden la propuesta de FoodSave, pueden encontrar ofertas de su interés, consultar sus condiciones y completar el proceso de reserva, así como identificar factores relacionados con la confianza, el ahorro y la disposición a recoger los alimentos dentro del horario indicado.
+
+**Elementos que se presentarán durante la sesión:**
+
+- **Landing Page:** Secciones Home, How it works, Benefits, Impact y Contact, para evaluar la comprensión del servicio y la claridad de la información presentada.
+- **Aplicación web:** Registro, inicio de sesión, catálogo de ofertas, filtros, detalle de oferta, confirmación de reserva y sección Mis Reservas.
+- **Escenario de prueba:** El participante desea encontrar un plato de calidad a precio reducido en un restaurante cercano, reservarlo y acudir a recogerlo dentro del horario disponible.
+
+**User Flows por validar:**
+
+| Código | User Flow | Recorrido de validación | Resultado esperado |
+|---|---|---|---|
+| C-F01 | Comprender el servicio | Ingresar a la Landing Page → revisar How it works y Benefits → identificar la acción principal. | El participante explica cómo acceder a las ofertas de FoodSave. |
+| C-F02 | Registrarse e iniciar sesión | Abrir la aplicación → completar el registro de cliente → iniciar sesión. | El participante comprende los formularios y accede a su cuenta. |
+| C-F03 | Explorar y filtrar ofertas | Abrir el catálogo → revisar las ofertas activas → aplicar los filtros disponibles → seleccionar una oferta. | El participante encuentra una alternativa de su interés. |
+| C-F04 | Consultar y reservar | Abrir el detalle de una oferta → revisar precio, disponibilidad y condiciones → confirmar la reserva. | El participante comprende la oferta y completa o simula la reserva. |
+| C-F05 | Consultar reserva y recojo | Revisar la confirmación → ingresar a Mis Reservas → identificar estado y código de recojo → explicar cómo lo presentaría en el establecimiento. | El participante identifica la información necesaria para recoger su pedido. |
+
+**Preguntas de validación (8):**
+
+1. Después de explorar la Landing Page, ¿qué entendió sobre el funcionamiento de FoodSave y qué información le ayudaría a confiar más en el servicio?
+2. ¿Qué tan sencillo le resultó registrarse e iniciar sesión en la aplicación? ¿Hubo algún campo o paso que le generara confusión?
+3. Al explorar el catálogo de ofertas, ¿qué tan fácil fue encontrar un plato de su interés y qué información considera importante visualizar desde el listado?
+4. ¿Cómo fue su experiencia utilizando los filtros disponibles y qué opciones adicionales le ayudarían a encontrar ofertas cercanas o adecuadas a sus preferencias?
+5. Al revisar el detalle de una oferta, ¿la información sobre el precio, el descuento, la disponibilidad y las condiciones de recojo le pareció suficiente para decidir? ¿Qué faltaría?
+6. ¿Qué tan claro le resultó el proceso de reserva y la confirmación del pedido? ¿En qué momento tuvo dudas o dificultades?
+7. Al consultar Mis Reservas y el código de recojo, ¿comprendió qué tendría que hacer al llegar al restaurante? ¿Qué información o indicación adicional necesitaría?
+8. Después de utilizar la plataforma, ¿en qué circunstancias consideraría reservar alimentos mediante FoodSave y qué cambios harían más probable que la utilizara nuevamente?
+
+#### Procedimiento de las sesiones de validación
+
+Cada entrevista se organizará en cuatro momentos: **(1) introducción y contextualización**, en la que se explicará el propósito de la sesión y se solicitará autorización para registrar las respuestas; **(2) exploración de la Landing Page**, durante la cual el participante navegará libremente y expresará su comprensión de la propuesta; **(3) ejecución de User Flows**, en la que realizará las tareas correspondientes a su segmento mientras el entrevistador registra dificultades, errores y comentarios; y **(4) preguntas de validación y cierre**, destinadas a recoger valoraciones, barreras de adopción y oportunidades de mejora.
+
+Para cada tarea se registrará si fue completada sin ayuda, con ayuda o no fue completada; también se anotarán los puntos de confusión, comentarios relevantes y sugerencias. Las respuestas se analizarán por segmento, contrastándolas con las hipótesis Lean UX del proyecto: facilidad de publicación de excedentes por parte de los negocios, atractivo de los descuentos para los consumidores y capacidad de encontrar y reservar ofertas. Los hallazgos permitirán priorizar mejoras de la Landing Page y de la aplicación en los siguientes ciclos de desarrollo.
+
+
 **Logros Destacados:**
 
 - Desarrollo de las interfaces de catálogo, ofertas, cuentas, reservas y recojos seleccionadas para el Sprint 2.
