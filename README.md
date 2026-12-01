@@ -67,6 +67,7 @@ Faculta de Ingeniería
 | ------- | -------- | ----------- | -------------------------------------- |
 | 1.0     | 17.09.2026 | Martínez Ramos Bryan Felix, Giuliano Angel Peláez Vargas, Medina Merma, Ingrid Melani, Huayra Moreyra José Maria | Desarrollo inicial del proyecto. Incluye desarrollo del perfil de la Startup y proceso Lean UX; además, se analizaron los competidores y se definieron los Segmentos Objetivos para, posteriormente, elaborar las entrevistas. Luego, se desarrolló  el Event Storming y se definió el Lenguaje Ubicuo. Después se realizó la especificación de requerimientos con las User Stories, Product Backlog e Impact Mapping. Seguidamente se prototipó y desarrolló la Landing Page para el proyecto. Finalmente, se desarrolló el Sprint Planning 1 del proyecto. |
 | 1.1 | 6.10.2026 | Martínez Ramos Bryan Felix; Giuliano Angel Peláez Vargas; Ingrid Melani Medina Merma; Huayra Moreyra José Maria | Se desarrolló el Sprint 2, enfocado en la implementación del frontend de FoodSave y la fake API, incluyendo las interfaces y funcionalidades principales, los datos de muestra y el despliegue de ambos componentes. |
+| 1.2 | 30.11.2026 | Giuliano Angel Peláez Vargas | Se documentó el Sprint 3, la división de responsabilidades, las evidencias de Swagger y el enlace del backend en los anexos. |
 <!-- Salto de Pagina -->
 <div style="page-break-after: always;"></div>
 
@@ -160,6 +161,20 @@ Para el desarrollo del **Project Report**, se utilizó un repositorio dentro de 
       - [5.2.1.6. Services Documentation Evidence for Sprint Review](#5216-services-documentation-evidence-for-sprint-review)
       - [5.2.1.7. Software Deployment Evidence for Sprint Review](#5217-software-deployment-evidence-for-sprint-review)
       - [5.2.1.8. Team Collaboration Insights during Sprint](#5218-team-collaboration-insights-during-sprint)
+    - [5.2.2. Sprint 2](#522-sprint-2)
+    - [5.2.3. Sprint 3](#523-sprint-3)
+      - [5.2.3.1. Sprint Planning 3](#5231-sprint-planning-3)
+      - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
+      - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
+      - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
+      - [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review)
+      - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
+      - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
+      - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+- [5.3. Validation Interviews](#53-validation-interviews)
+  - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
+  - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
+  - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
 
 
 - [Conclusiones](#conclusiones)
@@ -169,6 +184,7 @@ Para el desarrollo del **Project Report**, se utilizó un repositorio dentro de 
 
 - [Anexos](#anexos)
   - [Anexo A. Contenido con Videos](#anexo-a-contenido-con-videos)
+  - [Anexo C. Documentación del backend](#anexo-c-documentación-del-backend)
 
 <!-- Salto de Pagina -->
 <div style="page-break-after: always;"></div>
@@ -2239,6 +2255,85 @@ El frontend publica la compilación de Angular y sus rutas en Firebase Hosting. 
 
 En esta sección se presentan las evidencias de colaboración del equipo durante el Sprint 2, considerando las contribuciones realizadas por cada integrante en los repositorios del proyecto.
 
+### 5.2.3. Sprint 3
+
+#### 5.2.3.1. Sprint Planning 3
+
+| **Sprint #** | Sprint 3 |
+|---|---|
+| **Sprint Planning Background** | Implementar una primera versión del backend y persistir las cuentas, perfiles de negocio, ofertas, reservas y comentarios. |
+| **Date** | 5/11/2026 |
+| **Time** | No documentada |
+| **Location** | Reunión vía Discord |
+| **Prepared By** | Peláez Giuliano, responsable de preparar la reunión. |
+| **Attendees (to planning meeting)** | Peláez Giuliano / Medina Ingrid / Huayra José María |
+| **Sprint 2 Review Summary** | Se desplegaron el frontend Angular y la fake API para mostrar los principales flujos de FoodSave con datos de muestra. |
+| **Sprint 2 Retrospective Summary** | La separación entre frontend y API permitió avanzar por componentes; el siguiente paso fue implementar servicios propios con persistencia en una base de datos relacional. |
+| **Sprint Goal & User Stories** | Implementar una primera versión del backend para registro y acceso de usuarios, perfiles de negocio, consulta y gestión de ofertas, reservas y comentarios. |
+| **Sprint 3 Velocity** | US13 (5), US14 (3), US15 (2), US16 (3), US17 (2), US18 (5), US19 (3), US20 (3), US29 (3). **9 historias y 29 story points.** |
+| **Sum of Story Points** | **29 story points.** |
+
+#### 5.2.3.2. Aspect Leaders and Collaborators
+
+Giuliano lideró la preparación de la reunión. Las responsabilidades técnicas del Sprint 3 se distribuyeron entre los tres participantes:
+
+| Aspecto | Líder | Colaboradores |
+|---|---|---|
+| Registro, acceso y perfiles de usuario | Peláez Giuliano | Medina Ingrid / Huayra José María |
+| Perfiles y gestión de negocios | Medina Ingrid | Peláez Giuliano / Huayra José María |
+| Ofertas y reservas | Huayra José María | Peláez Giuliano / Medina Ingrid |
+| Documentación de API con Swagger | Peláez Giuliano | Medina Ingrid / Huayra José María |
+| Persistencia y despliegue | Medina Ingrid | Peláez Giuliano / Huayra José María |
+
+#### 5.2.3.3. Sprint Backlog 3
+
+| User Story Id | Estimación (Story Points) | Proceso |
+|---|---:|---|
+| US13 | 5 | Registro de cuentas y acceso. |
+| US14 | 3 | Consulta y actualización de perfiles. |
+| US15 | 2 | Preferencias y notificaciones. |
+| US16 | 3 | Registro y consulta de negocios. |
+| US17 | 2 | Consulta de ofertas. |
+| US18 | 5 | Publicación y edición de ofertas. |
+| US19 | 3 | Reservas y gestión del recojo. |
+| US20 | 3 | Comentarios y calificaciones. |
+| US29 | 3 | Persistencia y configuración del servicio. |
+| **Total** | **29** | **9 historias.** |
+
+#### 5.2.3.4. Development Evidence for Sprint Review
+
+Las capturas siguientes muestran la documentación de operaciones del backend publicada en Swagger durante el Sprint 3.
+
+![Swagger: operaciones de ofertas](./img/capitulo5/Sprint3/swagger-offers.jpg)
+
+![Swagger: operaciones de notificaciones](./img/capitulo5/Sprint3/swagger-notifications.jpg)
+
+![Swagger: operaciones de negocios](./img/capitulo5/Sprint3/swagger-businesses.jpg)
+
+![Swagger: operaciones de reservas](./img/capitulo5/Sprint3/swagger-reservations.jpg)
+
+![Swagger: operaciones de comentarios](./img/capitulo5/Sprint3/swagger-feedback.jpg)
+
+![Swagger: cuentas y estado del servicio](./img/capitulo5/Sprint3/swagger-accounts-health.jpg)
+
+#### 5.2.3.5. Execution Evidence for Sprint Review
+
+Swagger permite explorar los endpoints disponibles y revisar los modelos de solicitud y respuesta de los flujos de autenticación, negocios, ofertas, reservas, comentarios y notificaciones.
+
+#### 5.2.3.6. Services Documentation Evidence for Sprint Review
+
+El servicio documenta operaciones para registrar e iniciar sesión, consultar perfiles, gestionar negocios y ofertas, crear y consultar reservas, registrar comentarios y administrar preferencias de notificación. La documentación interactiva se enlaza como **FoodSave BackEnd** en los anexos.
+
+#### 5.2.3.7. Software Deployment Evidence for Sprint Review
+
+El backend está desplegado en Render y conectado a una base de datos PostgreSQL. La URL de Swagger se encuentra en el Anexo C.
+
+#### 5.2.3.8. Team Collaboration Insights during Sprint
+
+La planificación se realizó por Discord con Giuliano, Ingrid y José María. Las responsabilidades de implementación se distribuyeron entre los tres integrantes según los procesos del backlog.
+
+## 5.3. Validation Interviews
+
 ### 5.3.1. Diseño de Entrevistas
 
 Con el propósito de validar la propuesta de valor, la experiencia de usuario y las funcionalidades desarrolladas para FoodSave, el equipo de Smiling Food realizará entrevistas de validación con representantes de los dos segmentos objetivo definidos en el proyecto: **Negocios (restaurantes)** y **Clientes (consumidores)**. A diferencia de las entrevistas exploratorias realizadas durante la etapa de levantamiento de requerimientos, estas sesiones permitirán observar la interacción de los participantes con la Landing Page y la aplicación web, identificar dificultades de navegación y recopilar opiniones sobre la utilidad de la solución.
@@ -2316,6 +2411,11 @@ La validación se realizará mediante sesiones semiestructuradas en las que el e
 Cada entrevista se organizará en cuatro momentos: **(1) introducción y contextualización**, en la que se explicará el propósito de la sesión y se solicitará autorización para registrar las respuestas; **(2) exploración de la Landing Page**, durante la cual el participante navegará libremente y expresará su comprensión de la propuesta; **(3) ejecución de User Flows**, en la que realizará las tareas correspondientes a su segmento mientras el entrevistador registra dificultades, errores y comentarios; y **(4) preguntas de validación y cierre**, destinadas a recoger valoraciones, barreras de adopción y oportunidades de mejora.
 
 Para cada tarea se registrará si fue completada sin ayuda, con ayuda o no fue completada; también se anotarán los puntos de confusión, comentarios relevantes y sugerencias. Las respuestas se analizarán por segmento, contrastándolas con las hipótesis Lean UX del proyecto: facilidad de publicación de excedentes por parte de los negocios, atractivo de los descuentos para los consumidores y capacidad de encontrar y reservar ofertas. Los hallazgos permitirán priorizar mejoras de la Landing Page y de la aplicación en los siguientes ciclos de desarrollo.
+
+### 5.3.2. Registro de Entrevistas
+
+### 5.3.3. Evaluaciones según heurísticas
+
 
 
 **Logros Destacados:**
@@ -2420,3 +2520,7 @@ API simulada desplegada en Render, utilizada como fuente de datos para las funci
 https://foodsavefakeapi.onrender.com/
 
 Estos despliegues permiten evidenciar la ejecución e integración de los componentes desarrollados durante el proyecto FoodSave.
+
+### Anexo C. Documentación del backend
+
+[FoodSave BackEnd](https://foodsave-backend-b28w.onrender.com/swagger-ui.html)
