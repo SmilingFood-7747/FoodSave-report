@@ -2310,8 +2310,6 @@ El backend está desplegado en Render y conectado a una base de datos PostgreSQL
 
 La planificación se realizó por Discord con Giuliano, Ingrid y José María. Las responsabilidades de implementación se distribuyeron entre los tres integrantes según los procesos del backlog.
 
-## 5.3. Validation Interviews
-
 ### 5.3.1. Diseño de Entrevistas
 
 Con el propósito de validar la propuesta de valor, la experiencia de usuario y las funcionalidades desarrolladas para FoodSave, el equipo de Smiling Food realizará entrevistas de validación con representantes de los dos segmentos objetivo definidos en el proyecto: **Negocios (restaurantes)** y **Clientes (consumidores)**. A diferencia de las entrevistas exploratorias realizadas durante la etapa de levantamiento de requerimientos, estas sesiones permitirán observar la interacción de los participantes con la Landing Page y la aplicación web, identificar dificultades de navegación y recopilar opiniones sobre la utilidad de la solución.
@@ -2384,24 +2382,197 @@ La validación se realizará mediante sesiones semiestructuradas en las que el e
 7. Al consultar Mis Reservas y el código de recojo, ¿comprendió qué tendría que hacer al llegar al restaurante? ¿Qué información o indicación adicional necesitaría?
 8. Después de utilizar la plataforma, ¿en qué circunstancias consideraría reservar alimentos mediante FoodSave y qué cambios harían más probable que la utilizara nuevamente?
 
-#### Procedimiento de las sesiones de validación
+### 5.3.2. Registro de Entrevistas. 
 
-Cada entrevista se organizará en cuatro momentos: **(1) introducción y contextualización**, en la que se explicará el propósito de la sesión y se solicitará autorización para registrar las respuestas; **(2) exploración de la Landing Page**, durante la cual el participante navegará libremente y expresará su comprensión de la propuesta; **(3) ejecución de User Flows**, en la que realizará las tareas correspondientes a su segmento mientras el entrevistador registra dificultades, errores y comentarios; y **(4) preguntas de validación y cierre**, destinadas a recoger valoraciones, barreras de adopción y oportunidades de mejora.
+En esta sección se registran las entrevistas de validación realizadas con usuarios de cada segmento objetivo, siguiendo el guion de la sección 5.3.1. Cada entrevistado recorrió el Landing Page y la Web Application desplegada (sección 5.2.3.7) mientras pensaba en voz alta.
 
-Para cada tarea se registrará si fue completada sin ayuda, con ayuda o no fue completada; también se anotarán los puntos de confusión, comentarios relevantes y sugerencias. Las respuestas se analizarán por segmento, contrastándolas con las hipótesis Lean UX del proyecto: facilidad de publicación de excedentes por parte de los negocios, atractivo de los descuentos para los consumidores y capacidad de encontrar y reservar ofertas. Los hallazgos permitirán priorizar mejoras de la Landing Page y de la aplicación en los siguientes ciclos de desarrollo.
+**Segmento 1: Transportistas de carga terrestre (Carrier)**
+[Entrevistas de Validacion Segmento 01](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202213185_upc_edu_pe/IgBzN3ZJej9KRbyOrxt5s_aIAYR_r_NfQu2P3zyossPUquk?e=7KVTcN)
+| # | Nombres y Apellidos | Edad | Distrito | Screenshot | URL del video (Microsoft Stream) | Inicio | Duración |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Flor Pacheco| 21 | Urbanización La Encantada, en Chorrillos, Lima |  | [URL de Entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202213185_upc_edu_pe/IQBwnUJhZhfBQLwG3jlZ95XMAUs20BEmRXex8xwOA4ku5CI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=g59hW1) | 0:00 | 06:19 |
+| 2 | [Pendiente] | [Pendiente] | [Pendiente] | [Pendiente: captura] | [Pendiente: URL] | [URL de Entrevista] | [Pendiente] |
+| 3 | [Pendiente] | [Pendiente] | [Pendiente] | [Pendiente: captura] | [Pendiente: URL] | [URL de Entrevista] | [Pendiente] |
 
-### 5.3.2. Registro de Entrevistas
+**Segmento 2: Pequeños y medianos emprendedores (Merchant)**
+
+[Entrevistas de Validacion Segmento 02](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202213185_upc_edu_pe/IgAf2PQXgrYPSb4GKGjIlNziAVlmELXdJUotTa3Wgkw2zlY?e=OoeeLQ)
+
+| # | Nombres y Apellidos | Edad | Distrito | Screenshot | URL del video (Microsoft Stream) | Inicio | Duración |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Camila Benavente| 29 | San borja |  [Pendiente: URL] | [URL de Entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202213185_upc_edu_pe/IQC_OqxWE8yNQKACnRLF9mb4Acoqp9u3XbGu0_uiLKF4Q2M?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UCSN7M) |0:00|  03:30 |
+| 2 |Celeste Castro | 22 | [Pendiente: captura] | [Pendiente: URL] | [URL de Entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202213185_upc_edu_pe/IQCqmFd-g3PJTYQqzMS549opAYIVi9I98Gw4yPTTIKmow58?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=WnyVTM) | 0:00 |05:38 |
+| 3 | [Pendiente] | [Pendiente] | [Pendiente] | [Pendiente: captura] | [Pendiente: URL] | [URL de Entrevista] | [Pendiente] |
+
+**Resúmenes de Entrevistas**
+
+*Resumen de entrevista 1 (Segmento 1):* 
+
+Durante la sesión de validación correspondiente al segmento de restaurantes, la entrevistada Floredith Pacheco Trujillo (trabajadora de la cevichería El Puerto) comprendió adecuadamente el propósito de FoodSafe, valorándolo como una alternativa útil para comercializar excedentes de alimentos a precios reducidos, recuperar parte de la inversión en insumos y evitar el desperdicio de comida preparada. Respecto a la landing page, destacó la claridad sobre el funcionamiento del sistema de ofertas y sus beneficios económicos y ambientales, aunque señaló la necesidad de explicar mejor la gestión de pagos y las comisiones aplicables al restaurante. En cuanto a la publicación de platos con descuento, indicó que el flujo resulta sencillo e intuitivo, presentando únicamente dudas iniciales sobre el control de cantidades —para lo cual sugirió incluir una guía breve—, además de recomendar añadir campos para la cantidad exacta de porciones y un horario límite de entrega. Sobre la gestión de pedidos y verificación, consideró adecuada la separación entre reservas pendientes y completadas, pero propuso mostrar el nombre del cliente, el plato reservado y la hora límite de recojo, advirtiendo posibles inconvenientes con el código de verificación ante fallas de conexión o desconocimiento del cliente. Finalmente, señaló que aplicaría la plataforma en las últimas horas de atención del local —siempre que la carga operativa del personal y la demanda lo permitan—, priorizando como mejoras clave un sistema de notificaciones en tiempo real y un reporte de ventas recuperadas para incentivar su uso continuo.
+
+*Resumen de entrevista 2 (Segmento 1):* [Pendiente]
+
+*Resumen de entrevista 3 (Segmento 1):* [Pendiente]
+
+*Resumen de entrevista 1 (Segmento 2):* 
+
+Durante la sesión de validación de la plataforma FoodSafe, la entrevistada Camila Benavente (29 años) comprendió adecuadamente el propósito central del servicio, identificándolo como una alternativa para acceder a descuentos en alimentos y evitar el desperdicio en restaurantes. En cuanto a las tareas de registro, inicio de sesión y exploración del catálogo de ofertas, destacó que la interfaz resulta práctica, intuitiva y con un diseño atractivo donde los precios y descuentos se presentan de manera precisa. Respecto al uso de los filtros de búsqueda, señaló que son útiles aunque presentó una ligera dificultad propia de la versión de prueba; asimismo, indicó que el proceso de reserva y confirmación del pedido le resultó claro tras una breve adaptación inicial al ingresar. Como principal oportunidad de mejora en el detalle de las ofertas, recomendó incorporar de forma visible una casilla con el horario específico de recojo de la comida, señalando finalmente que utilizaría la plataforma de manera habitual —similar a aplicaciones como Rappi— motivada por el atractivo económico de los descuentos.
+
+*Resumen de entrevista 2 (Segmento 2):* 
+
+(0:18) Sí, claro, un gusto Ingrid, mi nombre es Celeste Castro, tengo 22 años y vivo en el (0:25) distrito de Magdalena del Mar. Ah, bueno, entendí que FoodSafe es una app que permite (0:53) comprar alimentos a precios mucho más reducidos que lo puedes encontrar en restaurantes y son los (1:00) mismos alimentos pero que están a punto de caducar o de ser inservible y al mismo tiempo por ello se (1:07) evita el desperdicio y bueno me daría más confianza conocer a otras opiniones de los (1:14) clientes, que los productos tengan rewards y bueno, conocer también las garantías de la calidad de (1:23) los alimentos. De acuerdo, muchas gracias.
+La siguiente pregunta es ¿qué tan sencilla te (1:32) resultó el registrarte o iniciar sesión en la aplicación? ¿Algún campo que te pareció algo (1:40) confuso? Me pareció muy muy sencillo poder registrarme y bueno hubo pocos campos y (1:50) habían opciones para ingresar mediante Google, lo cual me pareció un golazo. Bueno, (2:01) prosiguiendo con respecto al catálogo de ofertas, ¿qué tan fácil fue encontrar un plato de tu (2:08) interés y qué información consideras importante visualizar desde el listado? (2:15) Bueno, me pareció muy fácil encontrar una gran diversidad de platos y pues me gustaría (2:22) visualizar más sus fotografías, sus precios, descuentos y la ubicación del restaurante para (2:30) ver si pues podría llegar rápido. ¿Cómo fue tu experiencia utilizando los filtros disponibles y (2:40) qué opciones adicionales te ayudarían a encontrar ofertas cercanas o adecuadas a tus preferencias? (2:49) Los filtros me parecieron correctos y muy fáciles de usar, pero considero importante incluir filtros (2:56) como la cercanía donde vives, el tipo de comida, precio y horario de recojo.
+(3:08) Bueno, la siguiente pregunta es, al revisar el detalle de la oferta, la información sobre el (3:19) precio, el descuento y la disponibilidad y la condición del recojo, ¿fue suficiente para (3:27) decidirte o qué faltaría? Sí, en principio fue suficiente, pero me gustaría conocer un poquito (3:33) más sobre los ingredientes, el tamaño de la porción o la frescura de los alimentos. (3:43) ¿Qué tan claro te resultó el proceso de reserva y la confirmación de pedido? ¿En qué momento tuviste (3:50) dudas o dificultades? Bueno, me pareció muy clara, pero como sugerencia me gustaría recibir (3:59) como una confirmación inmediata de que mi pedido sí se procesó y bueno, también si se podrían (4:07) agregar condiciones de cancelación. ¿Qué información o indicaciones adicionales necesitarías? (4:31) Bueno, sé que debo presentar un código de recojo en el restaurante y, bueno, (4:40) me gustaría recibir como un recordatorio antes del horario establecido o a qué hora puedo recoger (4:49) mi comida.
+Y por último, después de utilizar la plataforma, ¿en qué circunstancias considerarías (4:57) reservar alimentos mediante FoodSafe y qué cambios harían más probable que la utilizaras nuevamente? (5:05) Bueno, utilizaría FoodSafe siempre que quiera ahorrar mis comidas y como estudiante (5:14) diversitario creo que siempre todos los días. Y volvería a utilizarlos si ofrece una gran (5:21) variedad de alimentos, buenos descuentos y restaurantes cercanos y reconocidos. De acuerdo, (5:32) esas fueron todas las preguntas.
+Muchas gracias por tu tiempo. Gracias.
+
+*Resumen de entrevista 3 (Segmento 2):* [Pendiente]
+
 
 ### 5.3.3. Evaluaciones según heurísticas
 
+La evaluación heurística de **FoodSave** tiene como propósito identificar problemas de experiencia de usuario en la Landing Page y en la aplicación web, considerando tres dimensiones: **usabilidad**, **diseño inclusivo** (*Inclusive Design*) y **arquitectura de información** (*Information Architecture*). Se empleará el formato establecido en el Anexo D del curso y se contrastarán las observaciones con los recorridos de validación de los segmentos **Negocios** y **Clientes**.
+
+Esta sección presenta el **instrumento y el procedimiento de evaluación**. Los hallazgos, sus severidades y las capturas deberán completarse a partir de las sesiones efectivamente realizadas; no se atribuyen errores a la aplicación sin evidencia de observación.
+
+#### UX Heuristics & Principles Evaluation
+
+**Usability – Inclusive Design – Information Architecture**
+
+| Campo | Información |
+| :--- | :--- |
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | Desarrollo de Aplicaciones Open Source |
+| **SECCIÓN** | NRC 7747 |
+| **PROFESORES** | Robles Fernández, Ivan |
+| **AUDITOR** | Smiling Food |
+| **CLIENTE(S)** | Participantes de los segmentos Negocios y Clientes|
+| **SITE O APP A EVALUAR** | FoodSave – Landing Page y aplicación web |
+| **APLICACIÓN WEB** | https://frontfoodsave.web.app/offers |
+| **FECHA DE EVALUACIÓN** |30/11/26|
 
 
-**Logros Destacados:**
+#### Objetivo y procedimiento de evaluación
 
-- Desarrollo de las interfaces de catálogo, ofertas, cuentas, reservas y recojos seleccionadas para el Sprint 2.
-- Uso de Angular 22 y Angular Material para los componentes de la interfaz.
-- Publicación del frontend en Firebase Hosting y de la fake API con datos de muestra en Render.
+Se evaluará si los participantes pueden comprender la propuesta de valor de FoodSave y completar los recorridos principales sin confusión, errores evitables ni barreras de acceso. El auditor observará las tareas sin anticipar sus soluciones, anotará dificultades y comentarios, y verificará si los problemas detectados se relacionan con principios heurísticos. Cuando corresponda, se documentarán capturas de pantalla y el contexto de reproducción del problema.
 
+Para cada tarea se registrarán: segmento, dispositivo, resultado (completada, completada con ayuda o no completada), observaciones, tiempo aproximado, heurística afectada y severidad. Las recomendaciones deberán ser específicas y verificables. La evaluación se realizará sobre las funcionalidades realmente disponibles en la versión examinada; si una tarea no puede ejecutarse por limitaciones del prototipo, se marcará **No evaluable** en lugar de considerarla automáticamente un error de usabilidad.
+
+#### TAREAS A EVALUAR
+
+**Landing Page (ambos segmentos)**
+
+1. Acceder a la Landing Page e identificar qué problema resuelve FoodSave.
+2. Encontrar la sección **How it works** y explicar cómo funciona el servicio.
+3. Identificar los beneficios para consumidores y restaurantes en **Benefits** e **Impact**.
+4. Encontrar una llamada a la acción para explorar la aplicación o solicitar información, así como la sección **Contact**.
+
+**Aplicación web – Segmento Clientes (consumidores)**
+
+5. Registrarse como cliente e iniciar sesión.
+6. Explorar el catálogo de ofertas activas y aplicar filtros.
+7. Consultar el detalle de una oferta y comprender precio, disponibilidad y condiciones mostradas.
+8. Realizar una reserva y localizar su confirmación y código de recojo.
+9. Acceder a **Mis Reservas** y consultar el estado de una reserva.
+
+**Aplicación web – Segmento Negocios (restaurantes)**
+
+10. Acceder al área correspondiente al negocio con las credenciales o datos de prueba proporcionados.
+11. Crear y publicar una oferta de alimentos excedentes, indicando la información requerida.
+12. Consultar las reservas vinculadas a las ofertas del negocio.
+13. Ingresar y validar el código de una reserva para confirmar el recojo.
+
+**No incluidas en el alcance de esta versión de la evaluación**
+
+1. Procesamiento de pagos reales o integración con pasarelas de pago.
+2. Notificaciones push reales y su entrega en dispositivos de usuarios.
+3. Cálculo automatizado de descuentos dinámicos en producción.
+4. Pruebas de rendimiento, seguridad, carga o disponibilidad de infraestructura.
+5. Flujos de fidelización u otras funciones que no estén disponibles en la versión evaluada.
+
+Las tareas 10 a 13 se evaluarán únicamente si el rol de negocio y sus pantallas están accesibles en el entorno de prueba.
+
+#### Heurísticas y principios considerados
+
+| Dimensión | Heurística o principio | Criterio de observación en FoodSave |
+| :--- | :--- | :--- |
+| **Usability** | Visibilidad del estado del sistema | Confirmaciones, carga, estados de reserva y publicación comprensibles. |
+| **Usability** | Correspondencia entre el sistema y el mundo real | Etiquetas, precios, horarios y términos familiares para restaurantes y consumidores. |
+| **Usability** | Libertad y control del usuario | Posibilidad de regresar, corregir entradas y abandonar un flujo sin perder información innecesariamente. |
+| **Usability** | Consistencia y estándares | Navegación, botones, mensajes y estilos coherentes entre pantallas. |
+| **Usability** | Prevención de errores | Validación de campos y advertencias antes de acciones importantes. |
+| **Usability** | Reconocimiento antes que recuerdo | Información relevante visible sin exigir memorizar códigos o pasos anteriores. |
+| **Usability** | Flexibilidad y eficiencia de uso | Filtros y recorridos adecuados para usuarios nuevos y frecuentes. |
+| **Usability** | Diseño estético y minimalista | Contenido y controles prioritarios sin distracciones innecesarias. |
+| **Usability** | Ayudar a reconocer, diagnosticar y recuperarse de errores | Mensajes claros y orientaciones para corregir errores. |
+| **Usability** | Ayuda y documentación | Instrucciones suficientes para publicar, reservar o confirmar un recojo. |
+| **Inclusive Design** | Proporcionar experiencias comparables | Imágenes con alternativas textuales, controles accesibles y contenido no dependiente solo del color. |
+| **Inclusive Design** | Considerar situaciones diversas | Lectura y uso en pantallas pequeñas, diferentes condiciones de iluminación y niveles de experiencia digital. |
+| **Inclusive Design** | Ofrecer opciones y control | Navegación por teclado, foco visible y posibilidad de revisar decisiones. |
+| **Inclusive Design** | Priorizar el contenido | Jerarquía visual y textual que facilite identificar ofertas y acciones esenciales. |
+| **Information Architecture** | **Is it findable?** | Las ofertas, reservas, beneficios y opciones del negocio son fáciles de localizar. |
+| **Information Architecture** | **Is it understandable?** | Categorías, títulos y nombres de acciones se comprenden sin explicación del auditor. |
+| **Information Architecture** | **Is it usable?** | La organización de la información facilita completar cada tarea. |
+| **Information Architecture** | **Is it consistent?** | La estructura de navegación y la terminología se mantienen entre secciones. |
+
+#### ESCALA DE SEVERIDAD
+
+| Nivel | Descripción | Prioridad de corrección |
+| :---: | :--- | :--- |
+| **1** | **Problema superficial:** el usuario puede superarlo fácilmente o sucede con muy poca frecuencia. | Corregir si existe tiempo disponible. |
+| **2** | **Problema menor:** ocurre con cierta frecuencia o requiere un esfuerzo adicional para superarlo. | Prioridad baja para la siguiente versión. |
+| **3** | **Problema mayor:** ocurre frecuentemente o dificulta considerablemente que el usuario complete la tarea. | Prioridad alta. |
+| **4** | **Problema muy grave:** impide continuar con una tarea esencial o utilizar adecuadamente la herramienta. | Corrección imprescindible antes del lanzamiento. |
+
+> **Nota:** Si no se detecta una infracción, no se crea una fila de problema. El nivel 0 puede utilizarse en notas internas para indicar ausencia de problemas, pero no forma parte de la escala de errores solicitada en el Anexo D.
+
+#### TABLA RESUMEN
+
+La siguiente tabla se completará **después de la observación**. Cada fila corresponde a un problema realmente identificado; no se asignan severidades por anticipado.
+
+| # | Problema identificado | Escala de severidad | Heurística/Principio violada(o) |
+| :---: | :--- | :---: | :--- |
+| 1 | [Describir el primer problema observado] | [1–4] | [Dimensión: principio] |
+| 2 | [Describir el segundo problema observado, si existe] | [1–4] | [Dimensión: principio] |
+| 3 | [Agregar únicamente si se identifica otro problema] | [1–4] | [Dimensión: principio] |
+
+#### DESCRIPCIÓN DE PROBLEMAS
+
+**PROBLEMA #1: [Título breve del hallazgo observado]**
+
+- **Severidad:** [1, 2, 3 o 4]
+- **Heurística violada:** [Usability / Inclusive Design / Information Architecture – nombre del principio]
+- **Segmento afectado:** [Negocios / Clientes / Ambos]
+- **Tarea y pantalla:** [Número de tarea y nombre de pantalla]
+
+**Problema:**
+
+[Describir qué intentó hacer el participante, qué ocurrió en la interfaz, por qué supone una dificultad y cuál fue su consecuencia. Evitar afirmaciones no verificadas.]
+
+**Evidencia:**
+
+![Captura del problema 1](RUTA_DE_LA_CAPTURA_1)
+
+*Figura X. Evidencia visual del problema #1 durante la evaluación de FoodSave. Sustituir por la captura real.*
+
+**Recomendación:**
+
+[Indicar una mejora concreta del diseño o comportamiento y explicar cómo resolvería el problema.]
+
+**PROBLEMA #2: [Título breve del segundo hallazgo, si corresponde]**
+
+- **Severidad:** [1, 2, 3 o 4]
+- **Heurística violada:** [Dimensión – principio]
+- **Segmento afectado:** [Negocios / Clientes / Ambos]
+- **Tarea y pantalla:** [Número de tarea y nombre de pantalla]
+
+**Problema:**
+
+[Describir la dificultad observada y su impacto.]
+
+**Evidencia:**
+
+![Captura del problema 2](RUTA_DE_LA_CAPTURA_2)
 <!-- Salto de Pagina -->
 <div style="page-break-after: always;"></div>
 
