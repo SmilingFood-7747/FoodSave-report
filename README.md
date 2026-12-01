@@ -1,60 +1,38 @@
 <!-- Carátula -->
 <div align="center">
-    <img src="img/logo-upc.png" width="150">
-</div>
-
-<div align="center">
-<br>
-
-<h1 style="text-align: center;">Universidad Peruana de Ciencias Aplicadas</h1>
-
-<h3 style="text-align: center; font-weight: normal; font-size: 22px; margin-top: 0;">
-Faculta de Ingeniería
-</h3>
-
-<br>
-<p align="center"><strong>Carreras:</strong> INGENIERÍA DE SOFTWARE</p>
-<p align="center"><strong>Ciclo:</strong> 2026-20</p>
-<p align="center">1ASI0729 - Desarrollo de Aplicaciones Open Source</p>
-<p align="center"><strong>NRC:</strong> 7747</p>
-<p align="center"><strong>Docente:</strong>  Robles Fernández, Ivan</p>
-<br>
-
-## "Informe del trabajo final"
-
-**Startup:**  
-<br>Smiling Food
-
-**Producto:**  
-<br>FoodSave
-
-## Relación de integrantes
-
-<table style="margin: 0 auto; border-collapse: collapse;" border="1">
-<tr>
-<th>Código</th>
-<th>Integrantes</th>
-</tr>
-<tr>
-<td>U202326295</td>
-<td>Huayra Moreyra José Maria</td>
-</tr>
-<tr>
-<td>U20221e121</td>
-<td>Giuliano Angel Peláez Vargas</td>
-</tr>
-<tr>
-<td>U202316246</td>
-<td>Martínez Ramos Bryan Felix</td>
-</tr>
-<tr>
-<td>U202213185</td>
-<td>Medina Merma, Ingrid Melani</td>
-</tr>
-</table>
-
-<div style="font-weight: bold;">Agosto 2026</div>
-
+  <img src="img/logo-upc.png" width="150" alt="Logo de la Universidad Peruana de Ciencias Aplicadas">
+  <h1>Universidad Peruana de Ciencias Aplicadas</h1>
+  <p>Carrera de Ingeniería de Software</p>
+  <p><strong>1ASI0729</strong><br>Desarrollo de Aplicaciones Open Source</p>
+  <p><strong>NRC</strong><br>7747</p>
+  <h2>Informe del Trabajo Final</h2>
+  <p><strong>Docente</strong><br>Robles Fernández, Iván</p>
+  <p><strong>Equipo</strong><br>Smiling Food</p>
+  <p><strong>Proyecto</strong><br>FoodSave</p>
+  <h3>Integrantes</h3>
+  <table style="margin: 0 auto; border-collapse: collapse;" border="1">
+    <tr>
+      <th>Código</th>
+      <th>Apellidos y Nombres</th>
+    </tr>
+    <tr>
+      <td>U202326295</td>
+      <td>Huayra Moreyra, José María</td>
+    </tr>
+    <tr>
+      <td>U20221e121</td>
+      <td>Peláez Vargas, Giuliano Angel</td>
+    </tr>
+    <tr>
+      <td>U202316246</td>
+      <td>Martínez Ramos, Bryan Felix</td>
+    </tr>
+    <tr>
+      <td>U202213185</td>
+      <td>Medina Merma, Ingrid Melani</td>
+    </tr>
+  </table>
+  <p><strong>Período 202620</strong><br>Noviembre 2026</p>
 </div>
 
 
